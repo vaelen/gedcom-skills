@@ -16,3 +16,4 @@ __pycache__/
 
 # Claude Code user-local settings (project-level settings.json IS committed)
 .claude/settings.local.json
+.claude/worktrees/

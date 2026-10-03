@@ -41,7 +41,8 @@ GEDCOM 7 is a breaking change from 5.5.x. `gedcom-lite` reads any of the three; 
 ```
 .
 ├── README.md              # this file
-├── CLAUDE.md              # working agreements for Claude Code in this repo
+├── .claude/
+│   └── CLAUDE.md          # working agreements for Claude Code in this repo
 ├── .claude-plugin/
 │   └── plugin.json        # plugin manifest
 ├── skills/

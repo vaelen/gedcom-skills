@@ -14,7 +14,8 @@ Read this file before doing any work in the repo.
 ```
 .
 ├── README.md
-├── CLAUDE.md
+├── .claude/
+│   └── CLAUDE.md
 ├── .claude-plugin/
 │   └── plugin.json        # plugin manifest
 ├── skills/
